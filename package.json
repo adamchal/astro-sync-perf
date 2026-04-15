@@ -1,0 +1,12 @@
+{
+  "name": "astro-sync-perf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^13.1.9",
+    "astro": "^6.1.6"
+  }
+}
